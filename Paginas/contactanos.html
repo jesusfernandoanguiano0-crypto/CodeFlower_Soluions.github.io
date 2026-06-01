@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Contáctanos — CodeFlower-Solutions. Estamos listos para transformar tu idea en tecnología."/>
+  <title>Contáctanos | CodeFlower-Solutions</title>
+  <link rel="stylesheet" href="../css/styles.css"/>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌸</text></svg>"/>
+</head>
+<body>
+
+<!-- ═══════════════════════════ NAVBAR ═══════════════════════════ -->
+<nav class="navbar" role="navigation" aria-label="Navegación principal">
+  <a class="nav-logo" href="../index.html">
+    <div class="logo-icon" aria-hidden="true"><img src="../Img/logo.png" alt="CodeFlower logo"/></div>
+    <div>
+      <div class="logo-text">Code<span>Flower</span></div>
+      <div class="logo-sub">Solutions</div>
+    </div>
+  </a>
+  <ul class="nav-links" role="list">
+    <li><a href="../index.html">Inicio</a></li>
+    <li><a href="detalles.html">Detalles</a></li>
+    <li><a href="contactanos.html" class="active nav-cta">Contáctanos</a></li>
+  </ul>
+  <button class="nav-hamburger" aria-label="Abrir menú">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ═══════════════════════════ PAGE HERO ═══════════════════════════ -->
+<header class="page-hero">
+  <div class="page-label">Hablemos</div>
+  <h1>Ponte en <span class="text-accent">contacto</span></h1>
+  <p>¿Tienes un proyecto, una pregunta o quieres saber más? Estamos a un mensaje de distancia.</p>
+</header>
+
+<!-- ═══════════════════════════ CONTACT ═══════════════════════════ -->
+<section aria-labelledby="contact-heading">
+  <div class="contact-grid">
+
+    <!-- Info column -->
+    <div class="reveal-left">
+      <div class="section-label">Información de contacto</div>
+      <h2 class="section-title" id="contact-heading">
+        Estamos <span>aquí</span><br>para ayudarte
+      </h2>
+      <div class="divider"></div>
+      <p style="color:var(--clr-muted);margin-bottom:2rem;line-height:1.8">
+        En CodeFlower-Solutions transformamos ideas en tecnología. Cuéntanos tu proyecto y comenzamos a construir juntos.
+      </p>
+
+      <div class="contact-items">
+        <div class="contact-item">
+          <div class="ci-icon">📧</div>
+          <div>
+            <div class="ci-label">Correo electrónico</div>
+            <div class="ci-value">code.flower.solutions@gmail.com</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="ci-icon">📱</div>
+          <div>
+            <div class="ci-label">Teléfono / WhatsApp</div>
+            <div class="ci-value">+52 (669) 199-3471</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="ci-icon">📍</div>
+          <div>
+            <div class="ci-label">Ubicación</div>
+            <div class="ci-value">Mazatlán, Sinaloa, México</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="ci-icon">🕐</div>
+          <div>
+            <div class="ci-label">Horario de atención</div>
+            <div class="ci-value">Sab – Dom, 10:00 am – 6:00 pm</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Form column -->
+    <div class="reveal-right">
+      <div class="contact-form">
+        <h3>Envíanos un mensaje</h3>
+
+        <!-- Mailto notice -->
+        <div class="mailto-notice">
+          <span class="mn-icon">📬</span>
+          <span>Al hacer clic en <strong>Enviar</strong>, se abrirá <strong>Gmail</strong> en una nueva pestaña con el mensaje listo para enviar a <strong>code.flower.solutions@gmail.com</strong>. Sin registros ni apps externas.</span>
+        </div>
+
+        <form id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="nombre">Nombre *</label>
+              <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required autocomplete="given-name"/>
+            </div>
+            <div class="form-group">
+              <label for="apellido">Apellido</label>
+              <input type="text" id="apellido" name="apellido" placeholder="Tu apellido" autocomplete="family-name"/>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Tu correo electrónico *</label>
+            <input type="email" id="email" name="email" placeholder="tu@correo.com" required autocomplete="email"/>
+          </div>
+
+          <div class="form-group">
+            <label for="telefono">Teléfono</label>
+            <input type="tel" id="telefono" name="telefono" placeholder="+52 (000) 000-0000" autocomplete="tel"/>
+          </div>
+
+          <div class="form-group">
+            <label for="servicio">Servicio de interés</label>
+            <select id="servicio" name="servicio">
+              <option value="" disabled selected>Selecciona una opción</option>
+              <option>Desarrollo de Software a Medida</option>
+              <option>Gestión de Bases de Datos</option>
+              <option>Diseño UI/UX</option>
+              <option>Consultoría Tecnológica</option>
+              <option>Ciberseguridad</option>
+              <option>Mantenimiento &amp; Soporte</option>
+              <option>Otro</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="asunto">Asunto *</label>
+            <input type="text" id="asunto" name="asunto" placeholder="¿De qué trata tu mensaje?" required/>
+          </div>
+
+          <div class="form-group">
+            <label for="mensaje">Mensaje *</label>
+            <textarea id="mensaje" name="mensaje" placeholder="Cuéntanos sobre tu proyecto o consulta…" required></textarea>
+          </div>
+
+          <button type="button" id="btnEnviar" class="btn-primary form-submit">
+            Abrir correo y enviar ✦
+          </button>
+
+          <div class="form-success" id="formSuccess" role="alert" style="display:none">
+            ✅ ¡Se abrió Gmail en una nueva pestaña! Revisa y haz clic en Enviar.
+          </div>
+          <div id="formError" role="alert" style="display:none;margin-top:.8rem;padding:.9rem 1.1rem;background:rgba(239,68,68,.08);border:1px solid rgba(239,68,68,.25);border-radius:var(--radius-md);font-size:.85rem;color:#fca5a5;">
+            ⚠️ Por favor completa los campos obligatorios (Nombre, Correo y Mensaje).
+          </div>
+        </form>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══════════════════════════ FAQ ═══════════════════════════ -->
+<section aria-labelledby="faq-heading">
+  <div class="section-label">Dudas frecuentes</div>
+  <h2 class="section-title reveal" id="faq-heading">Preguntas <span>frecuentes</span></h2>
+  <div class="divider reveal"></div>
+
+  <div style="max-width:720px;display:flex;flex-direction:column;gap:1rem">
+
+    <details class="faq-item reveal d1" style="
+      background:var(--clr-card);border:1px solid var(--clr-border);
+      border-radius:var(--radius-md);padding:1.4rem;cursor:pointer;
+    ">
+      <summary style="font-weight:600;font-size:.95rem;list-style:none;display:flex;justify-content:space-between;align-items:center">
+        ¿Cuánto tiempo toma desarrollar un proyecto? <span style="color:var(--clr-accent);font-size:1.2rem">+</span>
+      </summary>
+      <p style="color:var(--clr-muted);font-size:.9rem;margin-top:.8rem;line-height:1.7">
+        El tiempo varía según la complejidad. Un sitio informativo puede estar listo en 2–4 semanas, mientras que una aplicación a medida puede tomar 2–6 meses. Siempre definimos plazos claros al inicio del proyecto.
+      </p>
+    </details>
+
+    <details class="faq-item reveal d2" style="
+      background:var(--clr-card);border:1px solid var(--clr-border);
+      border-radius:var(--radius-md);padding:1.4rem;cursor:pointer;
+    ">
+      <summary style="font-weight:600;font-size:.95rem;list-style:none;display:flex;justify-content:space-between;align-items:center">
+        ¿Trabajan con pequeñas empresas y emprendedores? <span style="color:var(--clr-accent);font-size:1.2rem">+</span>
+      </summary>
+      <p style="color:var(--clr-muted);font-size:.9rem;margin-top:.8rem;line-height:1.7">
+        Sí, de hecho es uno de nuestros enfoques principales. Nuestra visión es impulsar el crecimiento digital de negocios locales y emprendedores con soluciones accesibles y de calidad.
+      </p>
+    </details>
+
+    <details class="faq-item reveal d3" style="
+      background:var(--clr-card);border:1px solid var(--clr-border);
+      border-radius:var(--radius-md);padding:1.4rem;cursor:pointer;
+    ">
+      <summary style="font-weight:600;font-size:.95rem;list-style:none;display:flex;justify-content:space-between;align-items:center">
+        ¿Ofrecen soporte después de entregar el proyecto? <span style="color:var(--clr-accent);font-size:1.2rem">+</span>
+      </summary>
+      <p style="color:var(--clr-muted);font-size:.9rem;margin-top:.8rem;line-height:1.7">
+        Absolutamente. Contamos con planes de mantenimiento y soporte continuo para garantizar que tu sistema funcione sin problemas a largo plazo.
+      </p>
+    </details>
+
+    <details class="faq-item reveal d4" style="
+      background:var(--clr-card);border:1px solid var(--clr-border);
+      border-radius:var(--radius-md);padding:1.4rem;cursor:pointer;
+    ">
+      <summary style="font-weight:600;font-size:.95rem;list-style:none;display:flex;justify-content:space-between;align-items:center">
+        ¿Cómo es el proceso de trabajo con ustedes? <span style="color:var(--clr-accent);font-size:1.2rem">+</span>
+      </summary>
+      <p style="color:var(--clr-muted);font-size:.9rem;margin-top:.8rem;line-height:1.7">
+        Seguimos un proceso ágil: (1) Consulta inicial para entender tus necesidades, (2) Propuesta y presupuesto, (3) Diseño y desarrollo iterativo con revisiones, (4) Entrega, pruebas y capacitación, (5) Soporte post-lanzamiento.
+      </p>
+    </details>
+
+  </div>
+</section>
+
+<!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
+<footer role="contentinfo">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a class="nav-logo" href="../index.html">
+        <div class="logo-icon"><img src="../img/logo.png" alt="CodeFlower logo"/></div>
+        <div>
+          <div class="logo-text">Code<span>Flower</span></div>
+          <div class="logo-sub">Solutions</div>
+        </div>
+      </a>
+      <p>Donde la tecnología florece y cada pétalo es un paso hacia la perfección.</p>
+    </div>
+    <div>
+      <h4>Navegación</h4>
+      <ul>
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="detalles.html">Detalles</a></li>
+        <li><a href="contactanos.html">Contáctanos</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Empresa</h4>
+      <ul>
+        <li><a href="../index.html#mision">Misión</a></li>
+        <li><a href="../index.html#valores">Valores</a></li>
+        <li><a href="detalles.html#equipo">Equipo</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contacto</h4>
+      <ul>
+        <li>code.flower.solutions@gmail.com</li>
+        <li>+52 (669) 199-3471</li>
+        <li>Mazatlán, Sinaloa, MX</li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<script src="../JavaScript/main.js"></script>
+<script>
+/* ── Mail form logic ── */
+document.getElementById('btnEnviar').addEventListener('click', function () {
+  const nombre  = document.getElementById('nombre').value.trim();
+  const apellido= document.getElementById('apellido').value.trim();
+  const email   = document.getElementById('email').value.trim();
+  const telefono= document.getElementById('telefono').value.trim();
+  const servicio= document.getElementById('servicio').value;
+  const asunto  = document.getElementById('asunto').value.trim();
+  const mensaje = document.getElementById('mensaje').value.trim();
+
+  const errorEl   = document.getElementById('formError');
+  const successEl = document.getElementById('formSuccess');
+  errorEl.style.display = 'none';
+  successEl.style.display = 'none';
+
+  // Validación básica
+  if (!nombre || !email || !mensaje) {
+    errorEl.style.display = 'block';
+    errorEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    return;
+  }
+
+  const dest    = 'code.flower.solutions@gmail.com';
+  const subject = encodeURIComponent(
+    asunto ? asunto : `Contacto desde sitio web — ${nombre} ${apellido}`.trim()
+  );
+
+  const body = encodeURIComponent(
+`Nuevo mensaje desde el sitio web de CodeFlower-Solutions
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Nombre:    ${nombre} ${apellido}
+Correo:    ${email}${telefono ? '\nTeléfono:  ' + telefono : ''}${servicio ? '\nServicio:  ' + servicio : ''}
+
+Mensaje:
+${mensaje}
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Enviado desde codeflower-solutions.com`
+  );
+
+  const gmailUrl = `https://mail.google.com/mail/?view=cm&to=${encodeURIComponent(dest)}&su=${subject}&body=${body}`;
+  window.open(gmailUrl, '_blank');
+
+  // Mostrar confirmación tras pequeño delay (el cliente de correo ya se abrió)
+  setTimeout(() => {
+    successEl.style.display = 'flex';
+    successEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  }, 600);
+});
+</script>
+</body>
+</html>
